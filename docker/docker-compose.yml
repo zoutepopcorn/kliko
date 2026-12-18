@@ -1,0 +1,9 @@
+services:
+  macless-haystack:
+    image: christld/macless-haystack:latest
+    container_name: macless-haystack
+    restart: unless-stopped
+    ports:
+      - "6176:6176"
+    volumes:
+      - ./data:/app/endpoint/data

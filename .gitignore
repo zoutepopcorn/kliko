@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+output/
+docker/data/
+firmware/.pio/
+firmware/include/secrets.h
+*.keys
+*_devices.json
+auth_adi.json
+macos-adi-session.json
+CoreADI*
